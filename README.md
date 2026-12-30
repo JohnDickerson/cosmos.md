@@ -1,4 +1,4 @@
-![SHROOMS](header.png)
+![COSMOS.md](header.png)
 
 # LOG IN, TURN ON, FREAK OUT
 

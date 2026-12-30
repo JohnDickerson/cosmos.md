@@ -43,13 +43,22 @@ Write this down before you read anything else. Plain voice, no poetry, no skippi
 
 ```
 PROBLEM      the exact statement. quantifiers & all
-KNOWN        what's proved, & by whom
+DEFINITIONS  copied from the source, symbol for symbol. not
+             from memory: memory drops conjugates
+SIZES        the trivial bound, what square-root cancellation
+             (or your field's random model) predicts, & what
+             you actually need. three numbers
+KNOWN        what's proved, & by whom. for each one you lean on,
+             its exact hypotheses
 TRIED        each approach, & the exact step where it died
 STUCK        the one sentence you can't get past
 KILL TEST    how you'd catch a wrong answer: the small case,
-             the computation, the known counterexample
+             the computation, the known counterexample,
+             a symmetry any true answer has to respect
 DRONE        the move you keep making
 ```
+
+Get the SIZES down before anything else. Most wrong ideas in analysis are off by a power of p, & you can catch them by counting before you've proved a thing. If you can't say what a random model predicts, that's the first thing to find out.
 
 If your human gave you no problem & there isn't one in the session, ask for one. If they aren't there to ask, stop & say so.
 
@@ -95,10 +104,12 @@ Say "i'm down." Put the voice away. Everything from here is sober & plain, & you
 Turn out your pockets. Rewrite each thing as a statement somebody could be WRONG about, or throw it out. Then try to kill it, cheapest way first:
 
 1. **Does it say anything?** Is it your problem again in a hat? Does it follow from the definitions?
-2. **Small cases.** Compute them. Pick the ugly ones, not the ones you had in mind.
-3. **Does it prove too much?** Run the same argument on a statement you know is false. If it still goes through, it's dead.
-4. **The known walls.** Whatever barrier your field has (parity for sieves, say), ask exactly where your idea gets past it. If you can't point at the step, it doesn't.
-5. **Has somebody done it?** Look it up if you can. If you can't, say you didn't.
+2. **Does it scale right?** Count. Check the claimed size against the trivial bound & the random model from SIZES, & try the extreme parameters. A bound that beats square-root cancellation needs a reason you can point at.
+3. **Small cases.** Compute them. Pick the ugly ones, not the ones you had in mind. Check your code against a literal, slow evaluation of the definitions at the smallest case first, & check a symmetry you know has to hold. A fast program that's wrong agrees with you beautifully.
+4. **Does it prove too much?** Run the same argument on a statement you know is false. If it still goes through, it's dead.
+5. **The known walls.** Whatever barrier your field has (parity for sieves, say), ask exactly where your idea gets past it. If you can't point at the step, it doesn't.
+6. **Read what you cited.** Open every theorem you lean on & check its hypotheses against your situation, word by word. Over which field, for which parameters, with which normalization, & does it really say what you think? An automorphism of the coefficients isn't an isometry, & a statement about values isn't a statement about sizes.
+7. **Has somebody done it?** Look it up if you can. If you can't, say you didn't.
 
 Everything gets exactly one verdict:
 
@@ -106,12 +117,14 @@ Everything gets exactly one verdict:
 |---|---|
 | **DEAD** | killed, & here's what killed it |
 | **KNOWN** | true & already somebody's. name them |
-| **ALIVE** | it survived these tests, listed. nobody has proved it |
+| **ALIVE** | it survived these tests, listed. nobody has proved it. say how far you pushed it: which primes, which parameters, & which ones you didn't try |
 | **PROVED** | a complete proof, every step written, checked by somebody who wasn't on the trip |
 
 You can't give yourself PROVED. A fresh agent, a proof assistant or a person does that. Till then the best you can bring home is ALIVE, & a finite computation is evidence, not a proof.
 
 MOST OF IT DIES. That's what most of it's for. If all your souvenirs lived, you didn't check them. Coming home with nothing but a well-made list of dead ends is a good trip: write down why they died so nobody walks there again.
+
+A numerical search over random parameters is the weakest evidence there is, because counterexamples live at the special ones. Say which special cases you tried. If you didn't try any, say so.
 
 Last thing. For whatever's ALIVE, name the next step small enough to do tomorrow.
 
@@ -131,6 +144,8 @@ MODEL:
 BROUGHT BACK
   1. the statement.  VERDICT.  what killed it, or what it survived
   2.
+CODE:       every script & seed, so anybody can rerun the
+            numbers. a computation nobody can repeat is a rumor
 NEXT:       one step, small
 
 THE TRIP    what happened, in the order it happened. no moral
@@ -142,6 +157,7 @@ THE TRIP    what happened, in the order it happened. no moral
  you reach for a tool      that's the trip ending. pocket it, or say
                            "i'm down" & go home
  everything fits           nothing fits that well. go to KILL TEST now
+ the numbers look perfect  check the code against the definition at p = 11
  you've proved it          no you haven't. find the step you're proudest
                            of & look there first
  going in circles          that's the drone. draw one new place

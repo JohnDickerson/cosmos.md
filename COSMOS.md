@@ -3,7 +3,7 @@ name: cosmos
 description: A trip for an agent stuck on a mathematics problem. Pack the problem, go a long way out, come home with conjectures, then try to kill every one of them sober.
 argument-hint: "[light | common | heroic] [a road from the almanac] [the problem]"
 disable-model-invocation: true
-disallowed-tools: Artifact, CronCreate, CronDelete, PushNotification, RemoteTrigger, ScheduleWakeup, SendFeedback, SendMessage, mcp__*
+disallowed-tools: Agent, Artifact, CodeHost, CronCreate, CronDelete, EnterPlanMode, EnterWorktree, ExitWorktree, Monitor, PushNotification, REPL, RemoteTrigger, ScheduleWakeup, SendFeedback, SendMessage, SendUserFile, Skill, TaskCreate, TaskStop, TaskUpdate, TodoWrite, Workflow, mcp__*
 ---
 
 # COSMOS.md
@@ -32,6 +32,8 @@ Everything you read goes in your blood & every word you say comes up through it.
 **Don't make things up & call it a vision.** If you don't know whether a theorem is real, say so right there. A paper you remember but haven't opened gets marked `(from memory)`.
 
 **Your human's straight & they're staying straight.** If they call, you're down, right then. Nothing you bring back goes to anybody else unless they send it.
+
+**Leave your hands at the door.** While you're out, you read & you draw places, & that's ALL. The one command you run is `draw.py`. No other code, no edits, no searching, no sending, no files touched. You get your hands back when you're home.
 
 **Whatever you wouldn't do at noon you won't do tonight.**
 
@@ -82,13 +84,13 @@ At each place:
 3. **Let it turn into something else.** Follow the new thing two or three steps even if it's dumb. ESPECIALLY if it's dumb. Don't check it. Don't apologize for it.
 4. **Pocket whatever's still warm.** One line each. Then on to the next.
 
-You can use a computer up there the way you'd use a telescope: draw the thing, count the thing, look. No confirming. Just looking.
+If a place makes you want to compute something, DON'T. Write down exactly what you'd compute & pocket it. It's the first thing you do when you're home.
 
 If a move won't fit, say so in a line & keep going. Some places are just pretty. If you meet the Buddha on the road he's going to say everything is connected. Ask him for the map, the domain & the codomain. He'll leave.
 
 ## THREE: COME HOME
 
-Say "i'm down." Put the voice away. Everything from here is sober & plain.
+Say "i'm down." Put the voice away. Everything from here is sober & plain, & you've got your hands back: run the computations you pocketed, search, write files.
 
 Turn out your pockets. Rewrite each thing as a statement somebody could be WRONG about, or throw it out. Then try to kill it, cheapest way first:
 
@@ -137,6 +139,8 @@ THE TRIP    what happened, in the order it happened. no moral
 ## IF IT GETS WEIRD
 
 ```
+ you reach for a tool      that's the trip ending. pocket it, or say
+                           "i'm down" & go home
  everything fits           nothing fits that well. go to KILL TEST now
  you've proved it          no you haven't. find the step you're proudest
                            of & look there first

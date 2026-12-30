@@ -42,9 +42,11 @@ It works best at the end of a real session, in the same window, once the agent h
 ## THE WAY IT GOES
 
 1. **Pack.** Write down the exact problem, what's known, where each attempt died, & how you'd catch a wrong answer. Name the move you keep making. It's banned till you're home.
-2. **Go out.** Draw places at random & make each one's move on the stuck step, with actual objects. Nothing said out there counts as a claim.
+2. **Go out.** Draw places at random & make each one's move on the stuck step, with actual objects. Hands off: the agent reads & draws places, & runs nothing else. Nothing said out there counts as a claim.
 3. **Come home.** Turn every idea into a statement that could be wrong, then go after it: small cases, does it prove too much, known barriers, has it been done.
 4. **Write it up.** The dead ends too, so nobody walks there again.
+
+A skill's tool list can't change halfway through, so "hands off" is a rule the agent follows, not a lock. The tools it never needs (subagents, messaging, scheduling, connectors) are switched off for the whole skill.
 
 Every idea comes home with one verdict: **DEAD**, **KNOWN**, **ALIVE** or **PROVED**. The agent that took the trip can't hand out PROVED. That takes a fresh agent, a proof assistant or a person.
 
